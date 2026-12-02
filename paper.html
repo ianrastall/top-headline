@@ -1,47 +1,81 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#151617">
 <title>The Top Headline — {day}</title>
 <link rel="alternate" type="application/rss+xml" title="The Top Headline" href="feed.xml">
+<script>
+function saved(key){{try{{return localStorage.getItem("headline."+key)}}catch{{return null}}}}
+if(saved("theme")==="light") document.documentElement.classList.add("light");
+</script>
 <style>
+:root{{color-scheme:dark;--paper:#151617;--ink:#f4f0e8;--accent:#ff9986;--line:#858583;background:var(--paper);color:var(--ink)}}
+:root.light{{color-scheme:light;--paper:#f7f3e9;--ink:#201e1b;--accent:#972e23;--line:#77736c}}
 *{{box-sizing:border-box}}
-body{{background:#f7f3e9;color:#201e1b;margin:0 auto;padding:clamp(18px,4vw,54px);max-width:1180px;font-family:Georgia,serif}}
-header,nav,footer,.by,small,summary{{font:600 .8rem/1.6 Arial,sans-serif}}
-header,nav,footer{{display:flex;align-items:center;justify-content:space-between;gap:1em}}
-header,nav,small{{text-transform:uppercase;letter-spacing:.1em}}
+body{{margin:auto;padding:clamp(16px,4vw,54px);max-width:1180px;font-family:Georgia,serif;overflow-wrap:anywhere}}
+header,.date,footer,.by,small,summary,.skip{{font:600 .94rem/1.55 Arial,sans-serif}}
+header,.date,footer,.tools{{display:flex;align-items:center;justify-content:space-between;gap:.5rem 1rem;flex-wrap:wrap}}
+[hidden]{{display:none}}
 header{{border-bottom:1px solid;padding-bottom:10px}}
-header span,.by,small,summary{{color:#9f3024}}
+.edition,.by,small,summary{{color:var(--accent)}}
+.edition,.date{{text-transform:uppercase;letter-spacing:.06em}}
+.tools{{justify-content:flex-start}}
+button,select,option{{font:inherit;color:var(--ink);background:var(--paper);max-width:100%}}
+button,select{{min-height:44px;padding:.4em .7em;border:1px solid var(--line);border-radius:5px;cursor:pointer}}
+button:hover,select:hover{{border-color:var(--accent)}}
+.skip{{position:absolute;top:-100vh;padding:.7rem;background:var(--paper)}}
+.skip:focus{{top:1rem}}
+:focus-visible{{outline:3px solid var(--accent);outline-offset:4px}}
 h1,h2{{text-align:center;letter-spacing:-.055em;text-wrap:balance}}
-h1{{margin:.16em 0 .2em;font-size:clamp(1.9rem,8.9vw,110px);line-height:1.05}}
-nav{{border-top:4px double;border-bottom:1px solid;padding:9px 0}}
+h1{{margin:.16em 0 .2em;font-size:clamp(1.9rem,8.9vw,6.875rem);line-height:1.1}}
+.date{{border-top:4px double;border-bottom:1px solid;padding:9px 0}}
 article{{text-align:center;padding:clamp(42px,6vw,84px) 0}}
-article:before{{content:"";display:block;width:56px;height:5px;background:#a83126;margin:auto}}
-h2{{margin:.48em auto .55em;font-size:clamp(2.15rem,5.25vw,68px);line-height:1.085;max-width:25ch;letter-spacing:-.036em;overflow-wrap:anywhere}}
+article:before{{content:"";display:block;width:56px;height:5px;background:var(--accent);margin:auto}}
+h2{{margin:.48em auto .55em;font-size:clamp(2rem,5.25vw,4.25rem);line-height:1.12;max-width:25ch;letter-spacing:-.036em}}
 a{{color:inherit;text-underline-offset:.22em}}
 h2 a,li a{{text-decoration:none}}
-a:hover{{color:#9f3024;text-decoration:underline;text-decoration-thickness:1px}}
+a:hover,a:focus-visible{{color:var(--accent);text-decoration:underline;text-decoration-thickness:2px}}
 .by{{font-size:1rem}}
-footer{{border-top:3px double;padding:16px 0;align-items:start;flex-wrap:wrap}}
-summary{{cursor:pointer;font-size:.94rem}}
+footer{{border-top:3px double;padding:12px 0;align-items:start}}
+summary{{cursor:pointer;font-size:1rem;padding:10px 0}}
+details{{min-width:0;max-width:100%}}
 details[open]{{flex-basis:100%}}
-p,li{{font:1.12rem/1.55 Georgia,serif;max-width:68ch}}
-ol{{padding:0;list-style:none}}li{{border-bottom:1px solid #cec8bc;padding:12px 0}}
-@media(max-width:540px){{nav,header{{font-size:.67rem;letter-spacing:.04em}}footer{{display:grid}}}}
+p,li{{font:1.12rem/1.6 Georgia,serif;max-width:68ch}}
+ol{{padding:0;list-style:none}}li{{border-bottom:1px solid var(--line);padding:12px 0}}
+:lang(ar){{letter-spacing:normal}}
+@media(max-width:620px){{.tools{{flex-basis:100%}}footer{{display:block}}.date{{letter-spacing:normal}}}}
+@media(forced-colors:active){{:focus-visible{{outline-color:Highlight}}}}
 </style>
-<header><span>● &nbsp; {label}</span><a href="feed.xml">Subscribe via RSS ↗</a></header>
+<a class="skip" href="#lead" data-i="skip">Skip to headline</a>
+<header>
+<span class="edition"><span aria-hidden="true">● &nbsp;</span><span data-i="world">{label}</span></span>
+<a href="feed.xml" hreflang="en" data-i="rss">Subscribe via RSS</a>
+<div class="tools" hidden>
+<select id="language" aria-label="Language">
+<option lang="en" value="en">English</option>
+<option lang="es" value="es">Español</option>
+<option lang="fr" value="fr">Français</option>
+<option lang="ar" value="ar">العربية</option>
+<option lang="zh-Hans" value="zh-Hans">简体中文</option>
+<option lang="ru" value="ru">Русский</option>
+</select>
+<button type="button" id="theme"></button>
+</div>
+</header>
 <main>
-<h1>The Top Headline</h1>
-<nav aria-label="Edition"><time>{day}</time><span>No. {number}</span></nav>
-<article><h2>{headline}</h2><div class="by">{source}</div></article>
+<h1 lang="en" dir="ltr">The Top Headline</h1>
+<div class="date"><time id="date" datetime="{instant}">{day}</time><span id="number" data-number="{number}">No. {number}</span></div>
+<article id="lead" tabindex="-1" lang="en" dir="ltr"><h2>{headline}</h2><div class="by">{source}</div></article>
 </main>
 <footer>
-<details><summary>Why this headline?</summary>
-<p>{evidence} Selected at {time}. {missing}</p>
-<p>{ranks}</p>
-<p>We take the first 12 eligible stories from each world feed at BBC News, The Guardian and The New York Times. Each must have appeared within 24 hours. The numbers above show positions among eligible stories.</p>
-<p>Each headline gets one vote from its own feed and one from each other feed with similar wording. We count the earliest match in each feed. Most votes wins. Ties go to the lowest sum of positions, then the highest individual placement, then the newest report.</p>
-<p>Feed order can reflect recency. Word matching can miss a connection or mistake two events for one. The selection stays fixed for the edition.</p></details>
-<details><summary>Previous editions</summary>{archive}</details>
+<details><summary data-i="why">Why this headline?</summary>
+<p id="result" data-matched="{matched}" data-available="{available}" data-absent="{absent}">{evidence} Selected at {time}. {missing}</p>
+<p lang="en" dir="ltr">{ranks}</p>
+<p data-i="pool">We take the first 12 eligible stories from each world feed at BBC News, The Guardian and The New York Times. Each must have appeared within 24 hours. The numbers above show positions among eligible stories.</p>
+<p data-i="rule">Each headline gets one vote from its own feed and one from each other feed with similar wording. We count the earliest match in each feed. Most votes wins. Ties go to the lowest sum of positions, then the highest individual placement, then the newest report.</p>
+<p data-i="limit">Feed order can reflect recency. Word matching can miss a connection or mistake two events for one. The selection stays fixed for the edition.</p></details>
+<details><summary data-i="archive">Previous editions</summary>{archive}</details>
 </footer>
+<script>{script}</script>
 </html>

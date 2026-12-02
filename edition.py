@@ -104,13 +104,15 @@ def render(history, base, out, preview=False):
     ranks = " · ".join(anchor(v,f'{s} #{v["rank"]}') for s,v in e["votes"].items())
     missing = ", ".join(s for s in SOURCES if s not in e["available"])
     stamp = datetime.fromisoformat(e["time"]).astimezone(CENTRAL)
-    archive = "".join(f'<li><small>{a["day"]} &nbsp; / &nbsp; {escape(a["source"])}</small><br>{anchor(a)}</li>' for a in history[1:])
+    archive = "".join(f'<li><small><time datetime="{a["day"]}">{a["day"]}</time> &nbsp; / &nbsp; {escape(a["source"])}</small><br><span lang="en" dir="ltr">{anchor(a)}</span></li>' for a in history[1:])
     page = Path("paper.html").read_text().format(
         day=stamp.strftime("%A, %B %d, %Y").replace(" 0"," "),
+        instant=stamp.isoformat(timespec="seconds"), matched=len(e["votes"]), available=len(e["available"]),
+        absent=escape(missing), script=Path("interface.js").read_text(),
         number=f"{len(history):04}",headline=anchor(e), source=anchor(e,e["source"]+" ↗"),
         evidence=evidence(e),ranks=ranks,time=stamp.strftime("%H:%M %Z"),
         missing=f"No eligible items from {missing}." if missing else "",
-        archive=f"<ol>{archive}</ol>" if archive else "<p>This is the first edition.</p>",
+        archive=f"<ol>{archive}</ol>" if archive else "<p data-i=first>This is the first edition.</p>",
         label="Fictional preview" if preview else "World edition")
     (out/"index.html").write_text(page)
     root = ET.Element("rss",version="2.0")
