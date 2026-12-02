@@ -4,7 +4,7 @@ on:
   push:
     branches: [main]
   schedule:
-    - cron: '17,47 * * * *'
+    - cron: '4,34 * * * *'
 concurrency:
   group: pages
   cancel-in-progress: false
@@ -17,7 +17,7 @@ jobs:
       id-token: write
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: ${{ steps.retry.outputs.page_url || steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v5
         with:
@@ -39,5 +39,34 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
+          name: pages-${{ github.run_attempt }}
       - uses: actions/deploy-pages@v4
         id: deploy
+        continue-on-error: true
+        with:
+          artifact_name: pages-${{ github.run_attempt }}
+      - if: steps.deploy.outcome == 'failure'
+        run: sleep 45
+      - uses: actions/deploy-pages@v4
+        id: retry
+        if: steps.deploy.outcome == 'failure'
+        with:
+          artifact_name: pages-${{ github.run_attempt }}
+      - name: Verify public front page and RSS
+        env:
+          BASE_URL: ${{ steps.pages.outputs.base_url }}
+        run: |
+          for file in index.html feed.xml; do
+            path="$file"
+            if [ "$file" = index.html ]; then path=""; fi
+            for attempt in {1..8}; do
+              url="${BASE_URL%/}/$path?check=$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT-$attempt"
+              if curl -fsSL --max-time 20 "$url" -o "$RUNNER_TEMP/public" &&
+                 cmp -s "_site/$file" "$RUNNER_TEMP/public"; then
+                echo "Verified $file"
+                break
+              fi
+              if [ "$attempt" = 8 ]; then echo "::error::Public $file differs from build or is unavailable"; exit 1; fi
+              sleep 15
+            done
+          done
