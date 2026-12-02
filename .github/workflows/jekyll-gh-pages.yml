@@ -1,10 +1,10 @@
-name: Daily edition
+name: Rolling edition
 on:
   workflow_dispatch:
   push:
     branches: [main]
   schedule:
-    - cron: '17 13,16 * * *'
+    - cron: '17,47 * * * *'
 concurrency:
   group: pages
   cancel-in-progress: false
@@ -33,7 +33,7 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add editions.json
           if ! git diff --cached --quiet; then
-            git commit -m 'Archive daily edition'
+            git commit -m 'Record change of lead'
             git push origin HEAD:main
           fi
       - uses: actions/upload-pages-artifact@v3

@@ -36,3 +36,19 @@ class Tests(unittest.TestCase):
             render([lead],"https://example.org/",out)
             self.assertIn("A &amp; B &lt;script&gt;",(out/"index.html").read_text())
             self.assertEqual(ET.parse(out/"feed.xml").findtext(".//item/title"),lead["title"])
+
+    def test_changes(self):
+        original = choose([story(a,"One")],now)
+        history = [original]
+        self.assertFalse(record(history,choose([story(b," ONE ")],now+timedelta(days=1))))
+        for i,title in enumerate(["Two","One"],1):
+            self.assertTrue(record(history,choose([story(a,title)], now+timedelta(minutes=i*30))))
+        with TemporaryDirectory() as tmp:
+            out=Path(tmp)
+            render(history,"https://example.org/",out,checked=now+timedelta(days=1))
+            page=(out/"index.html").read_text()
+            self.assertIn("Vol. 0002",page)
+            self.assertEqual(page.count("<li>"),2)
+            ids=[g.text for g in ET.parse(out/"feed.xml").findall(".//guid")]
+            self.assertEqual(ids[-1],"top-headline:2026-12-02")
+            self.assertEqual(len(set(ids)),3)

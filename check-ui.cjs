@@ -35,6 +35,6 @@ const {chromium} = require("playwright-core");
       }
     }
     assert.match(await page.locator("#date").innerText(),/2.*2026/);
-    assert.match(await page.locator("li time").innerText(),/1.*2026/);
+    assert.match(await page.locator("h3 time").innerText(),/1.*2026/);
   } finally { await browser.close(); }
 })();

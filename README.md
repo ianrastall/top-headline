@@ -2,7 +2,7 @@
 
 [Front page](https://ianrastall.github.io/top-headline/) · [RSS](https://ianrastall.github.io/top-headline/feed.xml)
 
-One linked world headline per Chicago calendar day. The first successful selection is saved in editions.json. The site lists all previous editions. The RSS feed includes the latest 90 with stable daily identifiers. Headlines belong to the credited publishers.
+A rolling world headline with a daily volume numbered by Chicago date. Earlier leads appear newest first, grouped by date. RSS includes the latest 90 changes. Publishers retain their original English headlines. The dark interface offers a light theme and six languages.
 
 ## Selection
 
@@ -12,7 +12,7 @@ Each candidate counts its own feed and the first direct match from each other fe
 
 ## Publishing
 
-Select GitHub Actions in Settings → Pages. Daily edition runs on main pushes, manual dispatch and at 13:17 and 16:17 UTC. The second run retries or republishes the saved edition. If no feed supplies eligible stories the run fails and the last page remains dated as before. GitHub can delay scheduled runs.
+Select GitHub Actions in Settings → Pages. Rolling edition checks on main pushes, manual dispatch and at 17 and 47 minutes past each hour. GitHub can delay or skip scheduled runs. Each successful check refreshes the page timestamp. Only a change of headline text (ignoring case, whitespace and Unicode compatibility variants) creates an archive commit and RSS entry. A returning lead gets a new entry. If no items qualify, the previous page remains live. Reload to see the latest check.
 
 For a local build use Python 3.11+ with timezone data.
 

@@ -1,7 +1,8 @@
-"""Select one world headline and render a static daily edition."""
+"""Select one world headline and render a rolling front page."""
 import json
 import os
 import re
+import unicodedata
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime, format_datetime
@@ -96,7 +97,17 @@ def evidence(e):
     return f"{n} of {len(e['available'])} available feeds carried similar headlines."
 
 
-def render(history, base, out, preview=False):
+def record(history, lead):
+    def identity(row):
+        text = unicodedata.normalize("NFKC", row["title"]).casefold()
+        return " ".join(text.split())
+    if history and identity(history[0]) == identity(lead):
+        return False
+    history.insert(0, dict(lead, guid="top-headline:"+lead["time"]))
+    return True
+
+
+def render(history, base, out, preview=False, checked=None):
     out.mkdir(exist_ok=True)
     e = history[0]
     def anchor(row,label=None):
@@ -104,15 +115,29 @@ def render(history, base, out, preview=False):
     ranks = " · ".join(anchor(v,f'{s} #{v["rank"]}') for s,v in e["votes"].items())
     missing = ", ".join(s for s in SOURCES if s not in e["available"])
     stamp = datetime.fromisoformat(e["time"]).astimezone(CENTRAL)
-    archive = "".join(f'<li><small><time datetime="{a["day"]}">{a["day"]}</time> &nbsp; / &nbsp; {escape(a["source"])}</small><br><span lang="en" dir="ltr">{anchor(a)}</span></li>' for a in history[1:])
+    checked = (checked or stamp).astimezone(CENTRAL)
+    volume = (checked.date()-datetime.fromisoformat(history[-1]["day"]).date()).days+1
+    archive = []
+    last = None
+    for row in history[1:]:
+        when = datetime.fromisoformat(row["time"]).astimezone(CENTRAL)
+        if when.date() != last:
+            if last:
+                archive.append("</ol>")
+            last = when.date()
+            archive.append(f'<h3><time datetime="{last}">{when:%B %d, %Y}</time></h3><ol role="list">')
+        archive.append(f'<li><small><time datetime="{when.isoformat(timespec="seconds")}">{when:%H:%M %Z}</time> · <bdi lang="en">{escape(row["source"])}</bdi></small><div lang="en" dir="ltr">{anchor(row)}</div></li>')
+    if archive:
+        archive.append("</ol>")
     page = Path("paper.html").read_text().format(
-        day=stamp.strftime("%A, %B %d, %Y").replace(" 0"," "),
+        day=checked.strftime("%A, %B %d, %Y").replace(" 0"," "),
+        checked=checked.isoformat(timespec="seconds"), clock=checked.strftime("%H:%M %Z"),
         instant=stamp.isoformat(timespec="seconds"), matched=len(e["votes"]), available=len(e["available"]),
         absent=escape(missing), script=Path("interface.js").read_text(),
-        number=f"{len(history):04}",headline=anchor(e), source=anchor(e,e["source"]+" ↗"),
-        evidence=evidence(e),ranks=ranks,time=stamp.strftime("%H:%M %Z"),
+        number=f"{volume:04}",headline=anchor(e), source=anchor(e,e["source"]+" ↗"),
+        evidence=evidence(e),ranks=ranks,time=stamp.strftime("%b %d, %Y · %H:%M %Z"),
         missing=f"No eligible items from {missing}." if missing else "",
-        archive=f"<ol>{archive}</ol>" if archive else "<p data-i=first>This is the first edition.</p>",
+        archive="".join(archive) if archive else "<p data-i=first>Earlier headlines will appear here when the lead changes.</p>",
         label="Fictional preview" if preview else "World edition")
     (out/"index.html").write_text(page)
     root = ET.Element("rss",version="2.0")
@@ -120,8 +145,10 @@ def render(history, base, out, preview=False):
     def field(parent,name,value,**attrs):
         ET.SubElement(parent,name,attrs).text=value
     field(channel,"title","The Top Headline")
-    field(channel,"description","One world headline a day.")
+    field(channel,"description","World news, updated when the leading headline changes.")
     field(channel,"link",base)
+    field(channel,"language","en")
+    field(channel,"ttl","30")
     ET.register_namespace("atom","http://www.w3.org/2005/Atom")
     ET.SubElement(channel,"{http://www.w3.org/2005/Atom}link",href=base+"feed.xml",rel="self",type="application/rss+xml")
     for row in history[:90]:
@@ -130,7 +157,7 @@ def render(history, base, out, preview=False):
         field(item,"source",row["source"],url=SOURCES[row["source"]][0])
         field(item,"link",row["link"])
         field(item,"description",row["source"]+" · "+row["day"]+". "+evidence(row))
-        field(item,"guid","top-headline:"+row["day"],isPermaLink="false")
+        field(item,"guid",row.get("guid","top-headline:"+row["day"]),isPermaLink="false")
         field(item,"pubDate",format_datetime(datetime.fromisoformat(row["time"])))
     ET.ElementTree(root).write(out/"feed.xml",encoding="utf-8",xml_declaration=True)
 
@@ -139,10 +166,10 @@ def main():
     now = datetime.now(timezone.utc)
     path = Path("editions.json")
     history = json.loads(path.read_text()) if path.exists() else []
-    if not history or history[0]["day"] < now.astimezone(CENTRAL).date().isoformat():
-        history.insert(0,collect(now))
-    render(history,os.environ["BASE_URL"].rstrip("/")+"/",Path("_site"))
-    path.write_text(json.dumps(history,indent=2,ensure_ascii=False)+"\n")
+    changed = record(history,collect(now))
+    render(history,os.environ["BASE_URL"].rstrip("/")+"/",Path("_site"),checked=now)
+    if changed:
+        path.write_text(json.dumps(history,indent=2,ensure_ascii=False)+"\n")
 
 
 if __name__ == "__main__":

@@ -14,8 +14,8 @@ if(saved("theme")==="light") document.documentElement.classList.add("light");
 :root.light{{color-scheme:light;--paper:#f7f3e9;--ink:#201e1b;--accent:#972e23;--line:#77736c}}
 *{{box-sizing:border-box}}
 body{{margin:auto;padding:clamp(16px,4vw,54px);max-width:1180px;font-family:Georgia,serif;overflow-wrap:anywhere}}
-header,.date,footer,.by,small,summary,.skip{{font:600 .94rem/1.55 Arial,sans-serif}}
-header,.date,footer,.tools{{display:flex;align-items:center;justify-content:space-between;gap:.5rem 1rem;flex-wrap:wrap}}
+header,.date,.method,.by,small,summary,.skip{{font:600 .94rem/1.55 Arial,sans-serif}}
+header,.date,.method,.tools{{display:flex;align-items:center;justify-content:space-between;gap:.5rem 1rem;flex-wrap:wrap}}
 [hidden]{{display:none}}
 header{{border-bottom:1px solid;padding-bottom:10px}}
 .edition,.by,small,summary{{color:var(--accent)}}
@@ -37,15 +37,25 @@ a{{color:inherit;text-underline-offset:.22em}}
 h2 a,li a{{text-decoration:none}}
 a:hover,a:focus-visible{{color:var(--accent);text-decoration:underline;text-decoration-thickness:2px}}
 .by{{font-size:1rem}}
-footer{{border-top:3px double;padding:12px 0;align-items:start}}
+.method{{border-top:3px double;padding:12px 0;align-items:start}}
 summary{{cursor:pointer;font-size:1rem;padding:10px 0}}
 details{{min-width:0;max-width:100%}}
 details[open]{{flex-basis:100%}}
 p,li{{font:1.12rem/1.6 Georgia,serif;max-width:68ch}}
 ol{{padding:0;list-style:none}}li{{border-bottom:1px solid var(--line);padding:12px 0}}
 :lang(ar){{letter-spacing:normal}}
-@media(max-width:620px){{.tools{{flex-basis:100%}}footer{{display:block}}.date{{letter-spacing:normal}}}}
+@media(max-width:620px){{.tools{{flex-basis:100%}}.method{{display:block}}.date{{letter-spacing:normal}}}}
 @media(forced-colors:active){{:focus-visible{{outline-color:Highlight}}}}
+article{{padding-bottom:28px}}
+.meta{{display:flex;flex-wrap:wrap;justify-content:center;gap:.4rem 1.5rem;font:1rem/1.6 Arial,sans-serif;text-align:center}}
+.method{{display:block;border:0;text-align:center;padding:6px 0 30px}}
+.method p{{text-align:start;margin-inline:auto}}
+section{{border-top:4px double;margin:auto;max-width:53rem;padding-bottom:3rem}}
+#earlier{{text-align:start;margin:1em 0;font-size:clamp(1.7rem,4vw,2.5rem)}}
+h3{{font:600 1rem/1.6 Arial,sans-serif;border-bottom:1px solid;padding-bottom:.5rem;margin-bottom:0}}
+ol{{margin-top:0}}
+li{{max-width:none;padding:1.1rem 0}}
+li div{{font-size:clamp(1.25rem,2.7vw,1.85rem);font-weight:bold;line-height:1.25;margin-top:.35rem}}
 </style>
 <a class="skip" href="#lead" data-i="skip">Skip to headline</a>
 <header>
@@ -65,17 +75,24 @@ ol{{padding:0;list-style:none}}li{{border-bottom:1px solid var(--line);padding:1
 </header>
 <main>
 <h1 lang="en" dir="ltr">The Top Headline</h1>
-<div class="date"><time id="date" datetime="{instant}">{day}</time><span id="number" data-number="{number}">No. {number}</span></div>
+<div class="date"><time id="date" datetime="{checked}">{day}</time><span id="number" data-number="{number}">Vol. {number}</span></div>
 <article id="lead" tabindex="-1" lang="en" dir="ltr"><h2>{headline}</h2><div class="by">{source}</div></article>
-</main>
-<footer>
+<div class="meta">
+<span id="selected" data-instant="{instant}">Selected {time}</span>
+<span id="checked">Last checked {clock}</span>
+</div>
+<div class="method">
 <details><summary data-i="why">Why this headline?</summary>
-<p id="result" data-matched="{matched}" data-available="{available}" data-absent="{absent}">{evidence} Selected at {time}. {missing}</p>
+<p id="result" data-matched="{matched}" data-available="{available}" data-absent="{absent}">{evidence} {missing}</p>
 <p lang="en" dir="ltr">{ranks}</p>
 <p data-i="pool">We take the first 12 eligible stories from each world feed at BBC News, The Guardian and The New York Times. Each must have appeared within 24 hours. The numbers above show positions among eligible stories.</p>
 <p data-i="rule">Each headline gets one vote from its own feed and one from each other feed with similar wording. We count the earliest match in each feed. Most votes wins. Ties go to the lowest sum of positions, then the highest individual placement, then the newest report.</p>
-<p data-i="limit">Feed order can reflect recency. Word matching can miss a connection or mistake two events for one. The selection stays fixed for the edition.</p></details>
-<details><summary data-i="archive">Previous editions</summary>{archive}</details>
-</footer>
+<p data-i="limit">Feed order can reflect recency. Word matching can miss a connection or mistake two events for one. Checks are scheduled every 30 minutes. The votes shown are from the moment this headline took the lead.</p></details>
+</div>
+<section aria-labelledby="earlier">
+<h2 id="earlier" data-i="archive">Earlier headlines</h2>
+{archive}
+</section>
+</main>
 <script>{script}</script>
 </html>
