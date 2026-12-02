@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Top Headline — {day}</title>
+<link rel="alternate" type="application/rss+xml" title="The Top Headline" href="feed.xml">
+<style>
+*{{box-sizing:border-box}}
+body{{background:#f7f3e9;color:#201e1b;margin:0 auto;padding:clamp(18px,4vw,54px);max-width:1180px;font-family:Georgia,serif}}
+header,nav,footer,.by,small,summary{{font:600 .8rem/1.6 Arial,sans-serif}}
+header,nav,footer{{display:flex;align-items:center;justify-content:space-between;gap:1em}}
+header,nav,small{{text-transform:uppercase;letter-spacing:.1em}}
+header{{border-bottom:1px solid;padding-bottom:10px}}
+header span,.by,small,summary{{color:#9f3024}}
+h1,h2{{text-align:center;letter-spacing:-.055em;text-wrap:balance}}
+h1{{margin:.16em 0 .2em;font-size:clamp(1.9rem,8.9vw,110px);line-height:1.05}}
+nav{{border-top:4px double;border-bottom:1px solid;padding:9px 0}}
+article{{text-align:center;padding:clamp(42px,6vw,84px) 0}}
+article:before{{content:"";display:block;width:56px;height:5px;background:#a83126;margin:auto}}
+h2{{margin:.48em auto .55em;font-size:clamp(2.15rem,5.25vw,68px);line-height:1.085;max-width:25ch;letter-spacing:-.036em;overflow-wrap:anywhere}}
+a{{color:inherit;text-underline-offset:.22em}}
+h2 a,li a{{text-decoration:none}}
+a:hover{{color:#9f3024;text-decoration:underline;text-decoration-thickness:1px}}
+.by{{font-size:1rem}}
+footer{{border-top:3px double;padding:16px 0;align-items:start;flex-wrap:wrap}}
+summary{{cursor:pointer;font-size:.94rem}}
+details[open]{{flex-basis:100%}}
+p,li{{font:1.12rem/1.55 Georgia,serif;max-width:68ch}}
+ol{{padding:0;list-style:none}}li{{border-bottom:1px solid #cec8bc;padding:12px 0}}
+@media(max-width:540px){{nav,header{{font-size:.67rem;letter-spacing:.04em}}footer{{display:grid}}}}
+</style>
+<header><span>● &nbsp; {label}</span><a href="feed.xml">Subscribe via RSS ↗</a></header>
+<main>
+<h1>The Top Headline</h1>
+<nav aria-label="Edition"><time>{day}</time><span>No. {number}</span></nav>
+<article><h2>{headline}</h2><div class="by">{source}</div></article>
+</main>
+<footer>
+<details><summary>Why this headline?</summary>
+<p>{evidence} Selected at {time}. {missing}</p>
+<p>{ranks}</p>
+<p>We take the first 12 eligible stories from each world feed at BBC News, The Guardian and The New York Times. Each must have appeared within 24 hours. The numbers above show positions among eligible stories.</p>
+<p>Each headline gets one vote from its own feed and one from each other feed with similar wording. We count the earliest match in each feed. Most votes wins. Ties go to the lowest sum of positions, then the highest individual placement, then the newest report.</p>
+<p>Feed order can reflect recency. Word matching can miss a connection or mistake two events for one. The selection stays fixed for the edition.</p></details>
+<details><summary>Previous editions</summary>{archive}</details>
+<details><summary>Why only one?</summary>
+<p>Every morning a man in the Soviet Union buys a newspaper, glances at the front page and throws it away. Eventually the seller asks him why.</p>
+<p>“I’m looking for an obituary.”<br>“But the obituaries are in the back.”<br>“The one I’m looking for will be on the front.”</p>
+<p>If things are falling apart, what would the headline say?</p></details>
+</footer>
+</html>
