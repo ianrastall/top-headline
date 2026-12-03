@@ -12,7 +12,7 @@ Each candidate counts its own feed and the first direct match from each other fe
 
 ## Publishing
 
-Select GitHub Actions in Settings → Pages. Rolling edition checks on main pushes, manual dispatch and at 4 and 34 minutes past each hour. GitHub can delay or skip scheduled runs. Each successful check refreshes the page timestamp. Only a change of headline text (ignoring case, whitespace and Unicode compatibility variants) creates an archive commit and RSS entry. A returning lead gets a new entry. If no items qualify, the previous page remains live. Reload to see the latest check.
+Select GitHub Actions in Settings → Pages. Rolling edition checks on main pushes, manual dispatch and at 16 and 46 minutes past each hour. GitHub can delay or skip scheduled runs. Each successful check refreshes the page timestamp. Only a change of headline text (ignoring case, whitespace and Unicode compatibility variants) creates an archive commit and RSS entry. A returning lead gets a new entry. If no items qualify, the previous page remains live. Reload to see the latest check.
 
 For a local build use Python 3.11+ with timezone data.
 

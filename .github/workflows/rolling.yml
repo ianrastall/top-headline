@@ -4,7 +4,7 @@ on:
   push:
     branches: [main]
   schedule:
-    - cron: '4,34 * * * *'
+    - cron: '16,46 * * * *'
 concurrency:
   group: pages
   cancel-in-progress: false
@@ -70,3 +70,10 @@ jobs:
               sleep 15
             done
           done
+      - name: Report scheduler status after setup
+        if: github.event_name == 'push'
+        continue-on-error: true
+        run: |
+          api="https://api.github.com/repos/$GITHUB_REPOSITORY/actions"
+          curl -fsS "$api/workflows/rolling.yml" | jq '{id, path, state}'
+          curl -fsS "$api/runs?event=schedule&per_page=3" | jq '{total_count, recent: [.workflow_runs[] | {id, created_at, conclusion}]}'
