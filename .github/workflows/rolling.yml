@@ -41,6 +41,7 @@ jobs:
           fi
       - name: Sync headline to repository description when enabled
         env:
+          SITE_URL: ${{ steps.pages.outputs.base_url }}
           GH_TOKEN: ${{ secrets.HEADLINE_DESCRIPTION_TOKEN }}
         run: |
           if [ -z "$GH_TOKEN" ]; then
@@ -49,9 +50,18 @@ jobs:
           fi
           endpoint="repos/$GITHUB_REPOSITORY"
           desired=$(jq -r '.[0].title | gsub("[[:space:]]+"; " ") | "BBC World — " + . | if length > 350 then .[:349] + "…" else . end' editions.json)
-          current=$(gh api "$endpoint" --jq '.description // ""')
+          metadata=$(gh api "$endpoint")
+          current=$(jq -r '.description // ""' <<< "$metadata")
+          homepage=$(jq -r '.homepage // ""' <<< "$metadata")
+          fields=()
           if [ "$desired" != "$current" ]; then
-            gh api --method PATCH "$endpoint" --raw-field "description=$desired" --silent
+            fields+=(--raw-field "description=$desired")
+          fi
+          if [ "${homepage%/}" = "${SITE_URL%/}" ]; then
+            fields+=(--raw-field "homepage=${SITE_URL%/}/feed.xml")
+          fi
+          if (( ${#fields[@]} )); then
+            gh api --method PATCH "$endpoint" "${fields[@]}" --silent
           fi
         continue-on-error: true
       - name: Compare the edition with the live site
@@ -60,7 +70,7 @@ jobs:
           BASE_URL: ${{ steps.pages.outputs.base_url }}
         run: |
           echo "artifact=pages-$GITHUB_RUN_ATTEMPT" >> "$GITHUB_OUTPUT"
-          { sha256sum editions.json edition.py paper.html interface.js; echo "$BASE_URL"; } |
+          { sha256sum _site/feed.xml _site/index.html; echo "$BASE_URL"; } |
             sha256sum | cut -d' ' -f1 > _site/edition.sha256
           echo "html_hash=$(sha256sum _site/index.html | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
           echo "rss_hash=$(sha256sum _site/feed.xml | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
@@ -105,7 +115,7 @@ jobs:
         if: steps.deploy.outcome == 'failure'
         with:
           artifact_name: ${{ needs.check.outputs.artifact }}
-      - name: Verify public front page and RSS
+      - name: Verify repository redirect and public RSS
         env:
           BASE_URL: ${{ needs.check.outputs.base_url }}
           HTML_HASH: ${{ needs.check.outputs.html_hash }}

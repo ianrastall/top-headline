@@ -1,4 +1,4 @@
-"""Select one world headline and render a rolling front page."""
+"""Publish the first BBC World headline to the repository and RSS."""
 import json
 import os
 import xml.etree.ElementTree as ET
@@ -59,43 +59,20 @@ def record(history, lead):
     return True
 
 
-def render(history, base, out, preview=False, checked=None):
+def render(history, base, out, repo_url):
     out.mkdir(exist_ok=True)
-    e = history[0]
-    def anchor(row,label=None):
-        return f'<a href="{escape(row["link"])}">{escape(label or row["title"])}</a>'
-    stamp = datetime.fromisoformat(e["time"]).astimezone(CENTRAL)
-    checked = (checked or stamp).astimezone(CENTRAL)
-    volume = (checked.date()-datetime.fromisoformat(min(r.get("first_day", r["day"]) for r in history)).date()).days+1
-    archive = []
-    last = None
-    for row in history[1:]:
-        when = datetime.fromisoformat(row["time"]).astimezone(CENTRAL)
-        if when.date() != last:
-            if last:
-                archive.append("</ol>")
-            last = when.date()
-            archive.append(f'<h3><time datetime="{last}">{when:%B %d, %Y}</time></h3><ol role="list">')
-        archive.append(f'<li><small><time datetime="{when.isoformat(timespec="seconds")}">{when:%H:%M %Z}</time> · <bdi lang="en">{escape(row["source"])}</bdi></small><div lang="en" dir="ltr">{anchor(row)}</div></li>')
-    if archive:
-        archive.append("</ol>")
-    page = Path("paper.html").read_text().format(
-        day=checked.strftime("%A, %B %d, %Y").replace(" 0"," "),
-        checked=checked.isoformat(timespec="seconds"), clock=checked.strftime("%H:%M %Z"),
-        instant=stamp.isoformat(timespec="seconds"),
-        script=Path("interface.js").read_text(),
-        number=f"{volume:04}",headline=anchor(e), source=anchor(e,e["source"]+" ↗"),
-        time=stamp.strftime("%b %d, %Y · %H:%M %Z"),
-        archive="".join(archive) if archive else "<p data-i=first>Earlier headlines will appear here when the lead changes.</p>",
-        label="Fictional preview" if preview else "World edition")
-    (out/"index.html").write_text(page)
+    destination = escape(repo_url, quote=True)
+    redirect = (f'<!doctype html><html lang="en"><meta charset="utf-8">'
+                f'<meta http-equiv="refresh" content="0; url={destination}">'
+                f'<title>The Top Headline</title><a href="{destination}">The Top Headline on GitHub</a></html>\n')
+    (out/"index.html").write_text(redirect, encoding="utf-8")
     root = ET.Element("rss",version="2.0")
     channel = ET.SubElement(root,"channel")
     def field(parent,name,value,**attrs):
         ET.SubElement(parent,name,attrs).text=value
     field(channel,"title","The Top Headline")
     field(channel,"description","The first article in the BBC News World feed.")
-    field(channel,"link",base)
+    field(channel,"link",repo_url)
     field(channel,"language","en")
     field(channel,"ttl","30")
     ET.register_namespace("atom","http://www.w3.org/2005/Atom")
@@ -111,7 +88,12 @@ def render(history, base, out, preview=False, checked=None):
     ET.ElementTree(root).write(out/"feed.xml",encoding="utf-8",xml_declaration=True)
 
 
-def update_readme(lead, path=Path("README.md")):
+def article_link(row):
+    article_path(row["link"])
+    return f'<a href="{escape(row["link"])}">{escape(row["title"])}</a>'
+
+
+def update_readme(history, base, path=Path("README.md")):
     start = "<!-- headline:start -->"
     end = "<!-- headline:end -->"
     original = path.read_text(encoding="utf-8")
@@ -119,9 +101,15 @@ def update_readme(lead, path=Path("README.md")):
     _, closing, after = rest.partition(end)
     if not (marker and closing):
         raise ValueError("README headline markers missing")
-    article_path(lead["link"])
-    link = f'<a href="{escape(lead["link"])}">{escape(lead["title"])}</a>'
-    updated = f"{before}{start}\n\n{link} · BBC News\n\n{end}{after}"
+    lines = ["BBC World — "+article_link(history[0]), "",
+             f"[Subscribe via RSS]({base}feed.xml) · [Full archive](editions.json)"]
+    if len(history) > 1:
+        lines.extend(["", "## Earlier headlines", ""])
+        for row in history[1:11]:
+            stamp = datetime.fromisoformat(row["time"]).astimezone(CENTRAL)
+            lines.append(f'- {stamp:%b %d, %Y · %H:%M %Z} — {article_link(row)}')
+    block = "\n".join(lines)
+    updated = f"{before}{start}\n\n{block}\n\n{end}{after}"
     if updated != original:
         path.write_text(updated, encoding="utf-8")
 
@@ -131,8 +119,10 @@ def main():
     path = Path("editions.json")
     history = json.loads(path.read_text()) if path.exists() else []
     changed = record(history, collect(now))
-    update_readme(history[0])
-    render(history,os.environ["BASE_URL"].rstrip("/")+"/",Path("_site"),checked=now)
+    base = os.environ["BASE_URL"].rstrip("/")+"/"
+    repository = os.environ.get("GITHUB_REPOSITORY", "ianrastall/top-headline")
+    update_readme(history, base)
+    render(history, base, Path("_site"), "https://github.com/"+repository)
     if changed:
         path.write_text(json.dumps(history,indent=2,ensure_ascii=False)+"\n")
 

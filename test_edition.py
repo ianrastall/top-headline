@@ -4,7 +4,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
-from edition import first_item, record, render
+from edition import first_item, record, render, update_readme
 
 now = datetime(2026, 12, 2, 15, tzinfo=timezone.utc)
 
@@ -45,6 +45,13 @@ class Tests(unittest.TestCase):
         lead = story("A & B <script>")
         with TemporaryDirectory() as tmp:
             out = Path(tmp)
-            render([lead], "https://example.org/", out)
-            self.assertIn("A &amp; B &lt;script&gt;", (out/"index.html").read_text())
+            render([lead], "https://example.org/", out, "https://github.com/example/test")
+            self.assertIn("url=https://github.com/example/test", (out/"index.html").read_text())
+            readme = out/"README.md"
+            readme.write_text("# The Top Headline\n\n<!-- headline:start --><!-- headline:end -->")
+            update_readme([lead, story("Earlier", "/news/earlier")], "https://example.org/", readme)
+            text = readme.read_text()
+            self.assertIn("A &amp; B &lt;script&gt;", text)
+            self.assertLess(text.index("BBC World —"), text.index("## Earlier headlines"))
+            self.assertIn("https://example.org/feed.xml", text)
             self.assertEqual(ET.parse(out/"feed.xml").findtext(".//item/title"), lead["title"])
