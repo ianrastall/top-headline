@@ -9,15 +9,18 @@ concurrency:
   group: pages
   cancel-in-progress: false
 jobs:
-  publish:
+  check:
     runs-on: ubuntu-latest
     permissions:
       contents: write
-      pages: write
-      id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.retry.outputs.page_url || steps.deploy.outputs.page_url }}
+      pages: read
+    outputs:
+      html_hash: ${{ steps.compare.outputs.html_hash }}
+      rss_hash: ${{ steps.compare.outputs.rss_hash }}
+      fingerprint_hash: ${{ steps.compare.outputs.fingerprint_hash }}
+      artifact: ${{ steps.compare.outputs.artifact }}
+      publish: ${{ steps.compare.outputs.publish }}
+      base_url: ${{ steps.pages.outputs.base_url }}
     steps:
       - uses: actions/checkout@v5
         with:
@@ -36,33 +39,75 @@ jobs:
             git commit -m 'Record change of lead'
             git push origin HEAD:main
           fi
+      - name: Compare the edition with the live site
+        id: compare
+        env:
+          BASE_URL: ${{ steps.pages.outputs.base_url }}
+        run: |
+          echo "artifact=pages-$GITHUB_RUN_ATTEMPT" >> "$GITHUB_OUTPUT"
+          { sha256sum editions.json edition.py paper.html interface.js; echo "$BASE_URL"; } |
+            sha256sum | cut -d' ' -f1 > _site/edition.sha256
+          echo "html_hash=$(sha256sum _site/index.html | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
+          echo "rss_hash=$(sha256sum _site/feed.xml | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
+          echo "fingerprint_hash=$(sha256sum _site/edition.sha256 | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
+          url="${BASE_URL%/}/edition.sha256?run=$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
+          status=$(curl -sSL --retry 3 --max-time 20 -o "$RUNNER_TEMP/live-edition" -w '%{http_code}' "$url")
+          case "$status" in
+            200) if cmp -s _site/edition.sha256 "$RUNNER_TEMP/live-edition"; then
+                   echo "BBC checked. Published edition is current."
+                   echo "publish=false" >> "$GITHUB_OUTPUT"
+                   exit 0
+                 fi ;;
+            404) ;; # The site has not published a fingerprint yet.
+            *) echo "::error::Could not check published edition (HTTP $status)"; exit 1 ;;
+          esac
+          echo "publish=true" >> "$GITHUB_OUTPUT"
       - uses: actions/upload-pages-artifact@v3
+        if: steps.compare.outputs.publish == 'true'
         with:
           path: _site
           name: pages-${{ github.run_attempt }}
+  publish:
+    needs: check
+    if: needs.check.outputs.publish == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.retry.outputs.page_url || steps.deploy.outputs.page_url }}
+    steps:
       - uses: actions/deploy-pages@v4
         id: deploy
         continue-on-error: true
         with:
-          artifact_name: pages-${{ github.run_attempt }}
+          artifact_name: ${{ needs.check.outputs.artifact }}
       - if: steps.deploy.outcome == 'failure'
         run: sleep 45
       - uses: actions/deploy-pages@v4
         id: retry
         if: steps.deploy.outcome == 'failure'
         with:
-          artifact_name: pages-${{ github.run_attempt }}
+          artifact_name: ${{ needs.check.outputs.artifact }}
       - name: Verify public front page and RSS
         env:
-          BASE_URL: ${{ steps.pages.outputs.base_url }}
+          BASE_URL: ${{ needs.check.outputs.base_url }}
+          HTML_HASH: ${{ needs.check.outputs.html_hash }}
+          RSS_HASH: ${{ needs.check.outputs.rss_hash }}
+          FINGERPRINT_HASH: ${{ needs.check.outputs.fingerprint_hash }}
         run: |
-          for file in index.html feed.xml; do
+          for file in index.html feed.xml edition.sha256; do
             path="$file"
-            if [ "$file" = index.html ]; then path=""; fi
+            case "$file" in
+              index.html) path=""; expected="$HTML_HASH" ;;
+              feed.xml) expected="$RSS_HASH" ;;
+              edition.sha256) expected="$FINGERPRINT_HASH" ;;
+            esac
             for attempt in {1..8}; do
               url="${BASE_URL%/}/$path?check=$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT-$attempt"
               if curl -fsSL --max-time 20 "$url" -o "$RUNNER_TEMP/public" &&
-                 cmp -s "_site/$file" "$RUNNER_TEMP/public"; then
+                 echo "$expected  $RUNNER_TEMP/public" | sha256sum --check --status; then
                 echo "Verified $file"
                 break
               fi
@@ -70,10 +115,3 @@ jobs:
               sleep 15
             done
           done
-      - name: Report scheduler status after setup
-        if: github.event_name == 'push'
-        continue-on-error: true
-        run: |
-          api="https://api.github.com/repos/$GITHUB_REPOSITORY/actions"
-          curl -fsS "$api/workflows/rolling.yml" | jq '{id, path, state}'
-          curl -fsS "$api/runs?event=schedule&per_page=3" | jq '{total_count, recent: [.workflow_runs[] | {id, created_at, conclusion}]}'

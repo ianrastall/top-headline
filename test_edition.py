@@ -30,6 +30,9 @@ class Tests(unittest.TestCase):
     def test_article_edits_and_return(self):
         history = [story()]
         edited = dict(story("Updated"), link="https://www.bbc.co.uk/news/one?at_medium=RSS#top")
+        equivalent = dict(history[0], link="https://www.bbc.co.uk/news/one?tracking=1")
+        self.assertFalse(record(history, equivalent))
+        self.assertEqual(history[0]["link"], story()["link"])
         self.assertTrue(record(history, edited))
         self.assertFalse(record(history, edited))
         self.assertEqual(len(history), 1)

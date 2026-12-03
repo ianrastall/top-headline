@@ -18,17 +18,9 @@ Each check takes the first item in the [BBC News World RSS feed](https://feeds.b
 
 ## Publishing
 
-Select GitHub Actions in Settings → Pages. Rolling edition checks on main pushes, manual dispatch and at 16 and 46 minutes past each hour. GitHub can delay or skip scheduled runs. Each successful check refreshes the page timestamp. Reload to see the latest check.
+GitHub Actions checks BBC World at 16 and 46 minutes past each hour. A new lead or title revision updates the archive and README. An unchanged scheduled check produces no commit or deployment. The workflow also publishes changes to the site itself and retries editions that failed to reach Pages. The page shows when the published edition was updated. The Actions log records individual checks.
 
-The README, public page and RSS use the same archived article. The README changes only when its headline block changes.
-
-## Five-minute collector
-
-Run `python collector.py` on one always-on machine using Python 3.11+. On Windows, install timezone data with `py -m pip install tzdata` first. It checks immediately and every five minutes while running. Use `--once` for a single check. The SQLite journal defaults to `~/.top-headline/collector.sqlite3`; use `--db PATH` to choose a persistent location. Inspect `feed.checked` for the last successful poll and `observations` for recorded changes.
-
-Local capture works immediately. For shared publication, configure `HEADLINE_GITHUB_TOKEN` on the collector host with contents read/write access scoped to this repository and run `python collector.py --publish`. Pending observations are replayed in order and committed using GitHub's file revision check. Upload failures stay queued for the next poll. An unchanged response or headline creates no new observation. GitHub Pages builds the README, page, and RSS from the archive exactly as received.
-
-The first published batch switches the repository into external-collector mode by recording `observed_at` on its lead. After that, the displayed timestamp is the last observation published by the collector. Later GitHub runs render that snapshot. To return to GitHub polling, stop the publishing collector and remove the lead's `observed_at` and `collector_cursor` fields in a commit to main.
+GitHub runs the entire workflow using its built-in token. Select GitHub Actions in Settings → Pages. Pushes to main and manual runs can also publish an edition. GitHub can delay or skip scheduled runs.
 
 For a local build use Python 3.11+ with timezone data.
 

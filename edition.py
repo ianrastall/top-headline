@@ -47,9 +47,10 @@ def record(history, lead):
         if article_path(row["link"]) != key:
             continue
         if index == 0:
-            changed = (row["title"], row["link"]) != (lead["title"], lead["link"])
+            if row["title"] == lead["title"]:
+                return False
             row.update(title=lead["title"], link=lead["link"])
-            return changed
+            return True
         history.pop(index)
         history.insert(0, dict(lead, first_day=row.get("first_day", row["day"]),
                                guid=row.get("guid", "top-headline:"+row["day"])))
@@ -129,11 +130,7 @@ def main():
     now = datetime.now(timezone.utc)
     path = Path("editions.json")
     history = json.loads(path.read_text()) if path.exists() else []
-    if history and history[0].get("observed_at"):
-        now = datetime.fromisoformat(history[0]["observed_at"])
-        changed = False
-    else:
-        changed = record(history,collect(now))
+    changed = record(history, collect(now))
     update_readme(history[0])
     render(history,os.environ["BASE_URL"].rstrip("/")+"/",Path("_site"),checked=now)
     if changed:
