@@ -39,6 +39,21 @@ jobs:
             git commit -m 'Record change of lead'
             git push origin HEAD:main
           fi
+      - name: Sync headline to repository description when enabled
+        env:
+          GH_TOKEN: ${{ secrets.HEADLINE_DESCRIPTION_TOKEN }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then
+            echo "Repository description sync is off."
+            exit 0
+          fi
+          endpoint="repos/$GITHUB_REPOSITORY"
+          desired=$(jq -r '.[0].title | gsub("[[:space:]]+"; " ") | "BBC World — " + . | if length > 350 then .[:349] + "…" else . end' editions.json)
+          current=$(gh api "$endpoint" --jq '.description // ""')
+          if [ "$desired" != "$current" ]; then
+            gh api --method PATCH "$endpoint" --raw-field "description=$desired" --silent
+          fi
+        continue-on-error: true
       - name: Compare the edition with the live site
         id: compare
         env:

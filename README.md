@@ -22,6 +22,10 @@ GitHub Actions checks BBC World at 16 and 46 minutes past each hour. A new lead 
 
 GitHub runs the entire workflow using its built-in token. Select GitHub Actions in Settings → Pages. Pushes to main and manual runs can also publish an edition. GitHub can delay or skip scheduled runs.
 
+### Headline in GitHub search
+
+GitHub repository search uses the About description. To put the current headline there, add an Actions repository secret named `HEADLINE_DESCRIPTION_TOKEN` containing a fine-grained token for this repository with Administration: write. The optional step compares the description with `BBC World — <headline>` and patches the description when they differ. Search visibility depends on GitHub indexing. The feed and Pages use the built-in workflow token.
+
 For a local build use Python 3.11+ with timezone data.
 
 ```sh
