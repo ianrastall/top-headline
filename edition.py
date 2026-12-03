@@ -110,11 +110,31 @@ def render(history, base, out, preview=False, checked=None):
     ET.ElementTree(root).write(out/"feed.xml",encoding="utf-8",xml_declaration=True)
 
 
+def update_readme(lead, path=Path("README.md")):
+    start = "<!-- headline:start -->"
+    end = "<!-- headline:end -->"
+    original = path.read_text(encoding="utf-8")
+    before, marker, rest = original.partition(start)
+    _, closing, after = rest.partition(end)
+    if not (marker and closing):
+        raise ValueError("README headline markers missing")
+    article_path(lead["link"])
+    link = f'<a href="{escape(lead["link"])}">{escape(lead["title"])}</a>'
+    updated = f"{before}{start}\n\n{link} · BBC News\n\n{end}{after}"
+    if updated != original:
+        path.write_text(updated, encoding="utf-8")
+
+
 def main():
     now = datetime.now(timezone.utc)
     path = Path("editions.json")
     history = json.loads(path.read_text()) if path.exists() else []
-    changed = record(history,collect(now))
+    if history and history[0].get("observed_at"):
+        now = datetime.fromisoformat(history[0]["observed_at"])
+        changed = False
+    else:
+        changed = record(history,collect(now))
+    update_readme(history[0])
     render(history,os.environ["BASE_URL"].rstrip("/")+"/",Path("_site"),checked=now)
     if changed:
         path.write_text(json.dumps(history,indent=2,ensure_ascii=False)+"\n")
