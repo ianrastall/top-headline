@@ -1,54 +1,47 @@
 import unittest
+import xml.etree.ElementTree as ET
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
 from tempfile import TemporaryDirectory
-from edition import *
 
-now = datetime(2026,12,2,15,tzinfo=timezone.utc)
-a,b,c = SOURCES
-def story(source,title,rank=1,age=0):
-    return dict(title=title,link="https://example.org/?a=1&b=2",
-                source=source,rank=rank,published=now.timestamp()-age)
+from edition import first_item, record, render
+
+now = datetime(2026, 12, 2, 15, tzinfo=timezone.utc)
+
+
+def story(title="One", path="/news/one", when=now):
+    return dict(title=title, source="BBC News", link="https://www.bbc.com"+path,
+                day=when.date().isoformat(), time=when.isoformat())
+
 
 class Tests(unittest.TestCase):
-    def test_votes(self):
-        title="Island nations agree on ocean treaty"
-        items=[story(a,"Unrelated story"),story(a,title,2),story(a,title,3),
-               story(b,"Ocean treaty agreed by island nations")]
-        lead=choose(items,now)
-        self.assertEqual(lead["source"],b)
-        self.assertEqual(lead["votes"][a]["rank"],2)
-        self.assertEqual(len(lead["votes"]),2)
+    def test_first_in_publisher_order(self):
+        data = """<rss><channel><item><title>First</title><link>https://www.bbc.com/news/one</link>
+          <pubDate>Mon, 30 Nov 2026 09:00:00 GMT</pubDate></item>
+          <item><title>Newer</title><link>https://www.bbc.com/news/two</link>
+          <pubDate>Wed, 02 Dec 2026 14:00:00 GMT</pubDate></item></channel></rss>"""
+        self.assertEqual(first_item(data, now)["title"], "First")
 
-    def test_fallback(self):
-        self.assertEqual(choose([story(a,"A",1,30),story(b,"B",1,10),
-                                 story(b,"C",2)],now)["title"],"B")
+    def test_unusable_lead(self):
+        for xml in ("<rss/>", "<rss><channel><item><title>A</title><link>https://example.org/a</link></item></channel></rss>"):
+            with self.assertRaises(ValueError):
+                first_item(xml, now)
 
-    def test_filter(self):
-        def item(link,age):
-            return f"<item><title>Test</title><link>{link}</link><pubDate>{format_datetime(now-timedelta(hours=age))}</pubDate></item>"
-        url="https://www.bbc.com/news/test"
-        data=item(url,26)+item("javascript:alert(1)",1)+item(url,0)*2
-        self.assertEqual(len(parse(a,"<rss><channel>"+data+"</channel></rss>",now)),1)
+    def test_article_edits_and_return(self):
+        history = [story()]
+        edited = dict(story("Updated"), link="https://www.bbc.co.uk/news/one?at_medium=RSS#top")
+        self.assertTrue(record(history, edited))
+        self.assertFalse(record(history, edited))
+        self.assertEqual(len(history), 1)
+        self.assertTrue(record(history, story("Updated", "/news/two", now+timedelta(minutes=30))))
+        self.assertTrue(record(history, dict(edited, time=(now+timedelta(hours=1)).isoformat())))
+        self.assertEqual(len(history), 2)
+        self.assertEqual(history[0]["guid"], "top-headline:2026-12-02")
 
     def test_render(self):
-        lead=choose([story(a,"A & B <script>")],now)
+        lead = story("A & B <script>")
         with TemporaryDirectory() as tmp:
-            out=Path(tmp)
-            render([lead],"https://example.org/",out)
-            self.assertIn("A &amp; B &lt;script&gt;",(out/"index.html").read_text())
-            self.assertEqual(ET.parse(out/"feed.xml").findtext(".//item/title"),lead["title"])
-
-    def test_changes(self):
-        original = choose([story(a,"One")],now)
-        history = [original]
-        self.assertFalse(record(history,choose([story(b," ONE ")],now+timedelta(days=1))))
-        for i,title in enumerate(["Two","One"],1):
-            self.assertTrue(record(history,choose([story(a,title)], now+timedelta(minutes=i*30))))
-        with TemporaryDirectory() as tmp:
-            out=Path(tmp)
-            render(history,"https://example.org/",out,checked=now+timedelta(days=1))
-            page=(out/"index.html").read_text()
-            self.assertIn("Vol. 0002",page)
-            self.assertEqual(page.count("<li>"),2)
-            ids=[g.text for g in ET.parse(out/"feed.xml").findall(".//guid")]
-            self.assertEqual(ids[-1],"top-headline:2026-12-02")
-            self.assertEqual(len(set(ids)),3)
+            out = Path(tmp)
+            render([lead], "https://example.org/", out)
+            self.assertIn("A &amp; B &lt;script&gt;", (out/"index.html").read_text())
+            self.assertEqual(ET.parse(out/"feed.xml").findtext(".//item/title"), lead["title"])

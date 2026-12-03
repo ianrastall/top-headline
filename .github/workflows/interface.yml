@@ -10,6 +10,6 @@ jobs:
         with:
           persist-credentials: false
       - run: |
-          python3 -c 'from test_edition import *; lead=choose([story(a,"A long headline about an international treaty between several island nations")],now); render([lead,dict(lead,day="2026-12-01",time=(now-timedelta(days=1)).isoformat())],"https://example.org/",Path("_site"))'
+          python3 -c 'from test_edition import *; lead=story("A long headline about an international treaty between several island nations"); render([lead,dict(lead,day="2026-12-01",time=(now-timedelta(days=1)).isoformat())],"https://example.org/",Path("_site"))'
           npm install --ignore-scripts --no-save playwright-core@1.56.1 axe-core@4.10.3
           node check-ui.cjs
