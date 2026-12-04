@@ -2,12 +2,13 @@
 
 <!-- headline:start -->
 
-BBC World — <a href="https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&amp;at_campaign=rss">Tech companies issue urgent call for advanced security over AI threat</a>
+BBC World — <a href="https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&amp;at_campaign=rss">Jensen Huang says AI chips were smuggled into China in bruising Senate hearing</a>
 
 [Subscribe via RSS](https://ianrastall.github.io/top-headline/feed.xml) · [Full archive](editions.json)
 
 ## Earlier headlines
 
+- Dec 03, 2026 · 04:47 CST — <a href="https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&amp;at_campaign=rss">Tech companies issue urgent call for advanced security over AI threat</a>
 - Dec 02, 2026 · 20:38 CST — <a href="https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&amp;at_campaign=rss">Rubio warns Ukraine war risks spreading into other countries</a>
 - Dec 02, 2026 · 13:02 CST — <a href="https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&amp;at_campaign=rss">German embassy in Kyiv damaged as eight killed in Russian drone attacks, Ukraine says</a>
 
