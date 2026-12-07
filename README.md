@@ -2,12 +2,13 @@
 
 <!-- headline:start -->
 
-BBC World — <a href="https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&amp;at_campaign=rss">Eisenkot says he has formed a government to replace Netanyahu as Israeli PM</a>
+BBC World — <a href="https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&amp;at_campaign=rss">Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM</a>
 
 [Subscribe via RSS](https://ianrastall.github.io/top-headline/feed.xml) · [Full archive](editions.json)
 
 ## Earlier headlines
 
+- Dec 06, 2026 · 18:42 CST — <a href="https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&amp;at_campaign=rss">Eisenkot says he has formed a government to replace Netanyahu as Israeli PM</a>
 - Dec 06, 2026 · 04:07 CST — <a href="https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&amp;at_campaign=rss">Crowds gather on Bondi Beach to mark anniversary of mass shooting</a>
 - Dec 05, 2026 · 14:48 CST — <a href="https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&amp;at_campaign=rss">US military executes Fort Hood attacker by firing squad</a>
 - Dec 05, 2026 · 06:29 CST — <a href="https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&amp;at_campaign=rss">Pilot rescued after US fighter jet downed in Strait of Hormuz</a>
