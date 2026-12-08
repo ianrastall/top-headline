@@ -21,6 +21,6 @@ BBC World — <a href="https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medi
 
 <!-- headline:end -->
 
-GitHub checks the first article in the [BBC News World feed](https://feeds.bbci.co.uk/news/world/rss.xml) every 15 minutes. A revised title updates the existing article in place.
+GitHub checks the first article in the [BBC News World feed](https://feeds.bbci.co.uk/news/world/rss.xml) every hour. A revised title updates the existing article in place.
 
 [Setup for forks](docs/setup.md)

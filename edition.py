@@ -74,7 +74,7 @@ def render(history, base, out, repo_url):
     field(channel,"description","The first article in the BBC News World feed.")
     field(channel,"link",repo_url)
     field(channel,"language","en")
-    field(channel,"ttl","15")
+    field(channel,"ttl","60")
     ET.register_namespace("atom","http://www.w3.org/2005/Atom")
     ET.SubElement(channel,"{http://www.w3.org/2005/Atom}link",href=base+"feed.xml",rel="self",type="application/rss+xml")
     for row in history[:90]:

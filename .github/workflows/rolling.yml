@@ -3,14 +3,17 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
+  # GitHub runs cron triggers on a best-effort basis and drops most of them,
+  # so the hourly chain in the `next` job does the real scheduling. This cron
+  # only restarts the chain if it ever breaks.
   schedule:
-    - cron: '7,22,37,52 * * * *'
-concurrency:
-  group: pages
-  cancel-in-progress: false
+    - cron: '17 * * * *'
 jobs:
   check:
     runs-on: ubuntu-latest
+    concurrency:
+      group: pages
+      cancel-in-progress: false
     permissions:
       contents: write
       pages: read
@@ -96,6 +99,9 @@ jobs:
     needs: check
     if: needs.check.outputs.publish == 'true'
     runs-on: ubuntu-latest
+    concurrency:
+      group: pages-deploy
+      cancel-in-progress: false
     permissions:
       pages: write
       id-token: write
@@ -140,3 +146,26 @@ jobs:
               sleep 15
             done
           done
+  next:
+    # Waits on the hourly-timer environment's 60-minute wait timer (no runner
+    # is used while waiting), then starts the next check. A newer run cancels
+    # an older waiting one, so only one chain is ever pending.
+    runs-on: ubuntu-latest
+    concurrency:
+      group: next-check
+      cancel-in-progress: true
+    environment: hourly-timer
+    permissions:
+      actions: write
+    steps:
+      - name: Queue the next check
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          started=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" --jq .run_started_at)
+          waited=$(( $(date +%s) - $(date -d "$started" +%s) ))
+          if (( waited < 3000 )); then
+            echo "::warning::The hourly-timer environment needs a 60-minute wait timer. Not queuing the next check."
+            exit 0
+          fi
+          gh workflow run rolling.yml --repo "$GITHUB_REPOSITORY" --ref main
