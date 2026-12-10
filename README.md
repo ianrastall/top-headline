@@ -2,12 +2,13 @@
 
 <!-- headline:start -->
 
-BBC World — <a href="https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&amp;at_campaign=rss">Ukrainian strike on Russian city of Taganrog kills 14, authorities say</a>
+BBC World — <a href="https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&amp;at_campaign=rss">Buyer of Princess Diana&#x27;s $5.8m &#x27;revenge dress&#x27; revealed</a>
 
 [Subscribe via RSS](https://ianrastall.github.io/top-headline/feed.xml) · [Full archive](editions.json)
 
 ## Earlier headlines
 
+- Dec 10, 2026 · 14:42 CST — <a href="https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&amp;at_campaign=rss">Ukrainian strike on Russian city of Taganrog kills 14, authorities say</a>
 - Dec 10, 2026 · 09:41 CST — <a href="https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&amp;at_campaign=rss">Putin says conquest of east Ukraine &#x27;inevitable&#x27; as Russians ask when war will end</a>
 - Dec 10, 2026 · 02:40 CST — <a href="https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&amp;at_campaign=rss">Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM</a>
 - Dec 09, 2026 · 08:49 CST — <a href="https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&amp;at_campaign=rss">Israel&#x27;s Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party</a>
@@ -17,7 +18,6 @@ BBC World — <a href="https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medi
 - Dec 07, 2026 · 16:39 CST — <a href="https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&amp;at_campaign=rss">Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM</a>
 - Dec 06, 2026 · 18:42 CST — <a href="https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&amp;at_campaign=rss">Eisenkot says he has formed a government to replace Netanyahu as Israeli PM</a>
 - Dec 06, 2026 · 04:07 CST — <a href="https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&amp;at_campaign=rss">Crowds gather on Bondi Beach to mark anniversary of mass shooting</a>
-- Dec 05, 2026 · 14:48 CST — <a href="https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&amp;at_campaign=rss">US military executes Fort Hood attacker by firing squad</a>
 
 <!-- headline:end -->
 
