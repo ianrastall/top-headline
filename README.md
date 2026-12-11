@@ -2,7 +2,7 @@
 
 <!-- headline:start -->
 
-BBC World — <a href="https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&amp;at_campaign=rss">Zelensky condemns &#x27;insane&#x27; Russian strike on bus as Trump and Putin discuss &#x27;Christmas ceasefire&#x27;</a>
+BBC World — <a href="https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&amp;at_campaign=rss">Zelensky condemns &#x27;insane&#x27; Russian strike on bus as attacks kill 29 in Ukraine</a>
 
 [Subscribe via RSS](https://ianrastall.github.io/top-headline/feed.xml) · [Full archive](editions.json)
 
