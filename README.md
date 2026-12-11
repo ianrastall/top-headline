@@ -2,7 +2,7 @@
 
 <!-- headline:start -->
 
-BBC World — <a href="https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&amp;at_campaign=rss">Car bomb kills three senior Ukrainian military figures in centre of Kyiv</a>
+BBC World — <a href="https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&amp;at_campaign=rss">Deadly attacks on Ukraine kill at least 25 including senior military figures</a>
 
 [Subscribe via RSS](https://ianrastall.github.io/top-headline/feed.xml) · [Full archive](editions.json)
 
