@@ -2,7 +2,7 @@
 
 <!-- headline:start -->
 
-BBC World — <a href="https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&amp;at_campaign=rss">Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu</a>
+BBC World — <a href="https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&amp;at_campaign=rss">Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on</a>
 
 [Subscribe via RSS](https://ianrastall.github.io/top-headline/feed.xml) · [Full archive](editions.json)
 
