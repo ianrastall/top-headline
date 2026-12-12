@@ -2,12 +2,13 @@
 
 <!-- headline:start -->
 
-BBC World — <a href="https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&amp;at_campaign=rss">Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires</a>
+BBC World — <a href="https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&amp;at_campaign=rss">&#x27;It&#x27;s a catastrophe&#x27;: Moment blast rips through Serbia explosives factory</a>
 
 [Subscribe via RSS](https://ianrastall.github.io/top-headline/feed.xml) · [Full archive](editions.json)
 
 ## Earlier headlines
 
+- Dec 11, 2026 · 19:16 CST — <a href="https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&amp;at_campaign=rss">Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires</a>
 - Dec 11, 2026 · 06:37 CST — <a href="https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&amp;at_campaign=rss">Zelensky condemns &#x27;insane&#x27; Russian strike on bus as attacks kill 29 in Ukraine</a>
 - Dec 10, 2026 · 19:36 CST — <a href="https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&amp;at_campaign=rss">Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on</a>
 - Dec 10, 2026 · 15:42 CST — <a href="https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&amp;at_campaign=rss">Buyer of Princess Diana&#x27;s $5.8m &#x27;revenge dress&#x27; revealed</a>
@@ -17,7 +18,6 @@ BBC World — <a href="https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medi
 - Dec 09, 2026 · 08:49 CST — <a href="https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&amp;at_campaign=rss">Israel&#x27;s Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party</a>
 - Dec 09, 2026 · 02:48 CST — <a href="https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&amp;at_campaign=rss">Iran in public shutdown over flu outbreak and gas shortages</a>
 - Dec 08, 2026 · 11:26 CST — <a href="https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&amp;at_campaign=rss">World on borrowed time with AI safety, Microsoft warns</a>
-- Dec 08, 2026 · 01:53 CST — <a href="https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&amp;at_campaign=rss">Two years after Assad, optimism gives way to realism in Syria</a>
 
 <!-- headline:end -->
 
