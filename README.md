@@ -2,12 +2,13 @@
 
 <!-- headline:start -->
 
-BBC World — <a href="https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&amp;at_campaign=rss">Burnham will call out Putin if he joins G20 via video</a>
+BBC World — <a href="https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&amp;at_campaign=rss">China earthquake kills 61 as rescuers search for survivors in freezing weather</a>
 
 [Subscribe via RSS](https://ianrastall.github.io/top-headline/feed.xml) · [Full archive](editions.json)
 
 ## Earlier headlines
 
+- Dec 13, 2026 · 21:04 CST — <a href="https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&amp;at_campaign=rss">Burnham will call out Putin if he joins G20 via video</a>
 - Dec 13, 2026 · 15:03 CST — <a href="https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&amp;at_campaign=rss">Serbia explosion death toll rises to 14 as thousands still displaced</a>
 - Dec 13, 2026 · 05:04 CST — <a href="https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&amp;at_campaign=rss">Smoke rises from site of Serbia blast as cause remains unclear</a>
 - Dec 13, 2026 · 01:04 CST — <a href="https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&amp;at_campaign=rss">Volunteers give mattresses and food to those displaced by Serbian blast</a>
@@ -17,7 +18,6 @@ BBC World — <a href="https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medi
 - Dec 11, 2026 · 06:37 CST — <a href="https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&amp;at_campaign=rss">Zelensky condemns &#x27;insane&#x27; Russian strike on bus as attacks kill 29 in Ukraine</a>
 - Dec 10, 2026 · 19:36 CST — <a href="https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&amp;at_campaign=rss">Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on</a>
 - Dec 10, 2026 · 15:42 CST — <a href="https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&amp;at_campaign=rss">Buyer of Princess Diana&#x27;s $5.8m &#x27;revenge dress&#x27; revealed</a>
-- Dec 10, 2026 · 14:42 CST — <a href="https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&amp;at_campaign=rss">Ukrainian strike on Russian city of Taganrog kills 14, authorities say</a>
 
 <!-- headline:end -->
 
