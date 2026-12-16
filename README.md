@@ -2,12 +2,13 @@
 
 <!-- headline:start -->
 
-BBC World — <a href="https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&amp;at_campaign=rss">Trump closes G20 summit saying Putin wants a deal, but Zelensky does not</a>
+BBC World — <a href="https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&amp;at_campaign=rss">US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap</a>
 
 [Subscribe via RSS](https://ianrastall.github.io/top-headline/feed.xml) · [Full archive](editions.json)
 
 ## Earlier headlines
 
+- Dec 15, 2026 · 21:25 CST — <a href="https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&amp;at_campaign=rss">Trump closes G20 summit saying Putin wants a deal, but Zelensky does not</a>
 - Dec 15, 2026 · 20:25 CST — <a href="https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&amp;at_campaign=rss">G20 exposes rifts between Trump and allies on Russia</a>
 - Dec 15, 2026 · 14:44 CST — <a href="https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&amp;at_campaign=rss">Russia and Ukraine begin largest prisoner exchange of the war</a>
 - Dec 14, 2026 · 22:42 CST — <a href="https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&amp;at_campaign=rss">Trump says &#x27;it takes two to tango&#x27; to end war in Ukraine after Putin addresses G20</a>
@@ -17,7 +18,6 @@ BBC World — <a href="https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medi
 - Dec 13, 2026 · 15:03 CST — <a href="https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&amp;at_campaign=rss">Serbia explosion death toll rises to 14 as thousands still displaced</a>
 - Dec 13, 2026 · 05:04 CST — <a href="https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&amp;at_campaign=rss">Smoke rises from site of Serbia blast as cause remains unclear</a>
 - Dec 13, 2026 · 01:04 CST — <a href="https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&amp;at_campaign=rss">Volunteers give mattresses and food to those displaced by Serbian blast</a>
-- Dec 12, 2026 · 13:46 CST — <a href="https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&amp;at_campaign=rss">Blast at Serbia explosives factory kills 11 and injures more than 1,700</a>
 
 <!-- headline:end -->
 
