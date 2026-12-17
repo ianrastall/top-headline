@@ -2,12 +2,13 @@
 
 <!-- headline:start -->
 
-BBC World — <a href="https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&amp;at_campaign=rss">Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says</a>
+BBC World — <a href="https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&amp;at_campaign=rss">Trump vetoes Epstein files bill minutes before deadline</a>
 
 [Subscribe via RSS](https://ianrastall.github.io/top-headline/feed.xml) · [Full archive](editions.json)
 
 ## Earlier headlines
 
+- Dec 16, 2026 · 13:28 CST — <a href="https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&amp;at_campaign=rss">Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says</a>
 - Dec 16, 2026 · 12:28 CST — <a href="https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&amp;at_campaign=rss">US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap</a>
 - Dec 15, 2026 · 21:25 CST — <a href="https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&amp;at_campaign=rss">Trump closes G20 summit saying Putin wants a deal, but Zelensky does not</a>
 - Dec 15, 2026 · 20:25 CST — <a href="https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&amp;at_campaign=rss">G20 exposes rifts between Trump and allies on Russia</a>
@@ -17,7 +18,6 @@ BBC World — <a href="https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medi
 - Dec 14, 2026 · 01:29 CST — <a href="https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&amp;at_campaign=rss">China earthquake kills 61 as rescuers search for survivors in freezing weather</a>
 - Dec 13, 2026 · 21:04 CST — <a href="https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&amp;at_campaign=rss">Burnham will call out Putin if he joins G20 via video</a>
 - Dec 13, 2026 · 15:03 CST — <a href="https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&amp;at_campaign=rss">Serbia explosion death toll rises to 14 as thousands still displaced</a>
-- Dec 13, 2026 · 05:04 CST — <a href="https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&amp;at_campaign=rss">Smoke rises from site of Serbia blast as cause remains unclear</a>
 
 <!-- headline:end -->
 
