@@ -2,12 +2,13 @@
 
 <!-- headline:start -->
 
-BBC World — <a href="https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&amp;at_campaign=rss">Sara Duterte ousted as Philippines vice-president and banned from politics</a>
+BBC World — <a href="https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&amp;at_campaign=rss">New Epstein files bill becomes law after US Congress overrides Trump veto</a>
 
 [Subscribe via RSS](https://ianrastall.github.io/top-headline/feed.xml) · [Full archive](editions.json)
 
 ## Earlier headlines
 
+- Dec 17, 2026 · 08:56 CST — <a href="https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&amp;at_campaign=rss">Sara Duterte ousted as Philippines vice-president and banned from politics</a>
 - Dec 16, 2026 · 23:30 CST — <a href="https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&amp;at_campaign=rss">Congress to vote on overriding Trump after he vetoes new Epstein bill</a>
 - Dec 16, 2026 · 13:28 CST — <a href="https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&amp;at_campaign=rss">Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says</a>
 - Dec 16, 2026 · 12:28 CST — <a href="https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&amp;at_campaign=rss">US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap</a>
@@ -17,7 +18,6 @@ BBC World — <a href="https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medi
 - Dec 14, 2026 · 22:42 CST — <a href="https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&amp;at_campaign=rss">Trump says &#x27;it takes two to tango&#x27; to end war in Ukraine after Putin addresses G20</a>
 - Dec 14, 2026 · 13:30 CST — <a href="https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&amp;at_campaign=rss">Putin tells G20 Ukraine war is not an invasion as Burnham urges him to &#x27;end killing now&#x27;</a>
 - Dec 14, 2026 · 01:29 CST — <a href="https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&amp;at_campaign=rss">China earthquake kills 61 as rescuers search for survivors in freezing weather</a>
-- Dec 13, 2026 · 21:04 CST — <a href="https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&amp;at_campaign=rss">Burnham will call out Putin if he joins G20 via video</a>
 
 <!-- headline:end -->
 
