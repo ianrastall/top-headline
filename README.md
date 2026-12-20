@@ -2,7 +2,7 @@
 
 <!-- headline:start -->
 
-BBC World — <a href="https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&amp;at_campaign=rss">Dozens injured as Israel anti-government protests turn violent</a>
+BBC World — <a href="https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&amp;at_campaign=rss">Eisenkot says government &#x27;will not surrender&#x27; as Israel protests turn violent</a>
 
 [Subscribe via RSS](https://ianrastall.github.io/top-headline/feed.xml) · [Full archive](editions.json)
 
