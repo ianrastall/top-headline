@@ -2,12 +2,13 @@
 
 <!-- headline:start -->
 
-BBC World — <a href="https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&amp;at_campaign=rss">Romania accuses Russia of attacking three cargo ships in Nato country&#x27;s waters</a>
+BBC World — <a href="https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&amp;at_campaign=rss">Police officers injured as Israel anti-government protests turn violent</a>
 
 [Subscribe via RSS](https://ianrastall.github.io/top-headline/feed.xml) · [Full archive](editions.json)
 
 ## Earlier headlines
 
+- Dec 19, 2026 · 09:14 CST — <a href="https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&amp;at_campaign=rss">Romania accuses Russia of attacking three cargo ships in Nato country&#x27;s waters</a>
 - Dec 18, 2026 · 16:50 CST — <a href="https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&amp;at_campaign=rss">Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO</a>
 - Dec 18, 2026 · 08:56 CST — <a href="https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&amp;at_campaign=rss">Ukraine strikes Russian bridge to Crimea, Russia says</a>
 - Dec 17, 2026 · 16:16 CST — <a href="https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&amp;at_campaign=rss">Trump says he has &#x27;nothing to hide&#x27; after Congress overrides Epstein files veto</a>
@@ -17,7 +18,6 @@ BBC World — <a href="https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medi
 - Dec 16, 2026 · 12:28 CST — <a href="https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&amp;at_campaign=rss">US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap</a>
 - Dec 15, 2026 · 21:25 CST — <a href="https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&amp;at_campaign=rss">Trump closes G20 summit saying Putin wants a deal, but Zelensky does not</a>
 - Dec 15, 2026 · 20:25 CST — <a href="https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&amp;at_campaign=rss">G20 exposes rifts between Trump and allies on Russia</a>
-- Dec 15, 2026 · 14:44 CST — <a href="https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&amp;at_campaign=rss">Russia and Ukraine begin largest prisoner exchange of the war</a>
 
 <!-- headline:end -->
 
