@@ -2,12 +2,13 @@
 
 <!-- headline:start -->
 
-BBC World — <a href="https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&amp;at_campaign=rss">China vows measures against US laws to restrict AI chip exports</a>
+BBC World — <a href="https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&amp;at_campaign=rss">Ukrainians in &#x27;tormented city&#x27; see life upended by Russian strikes</a>
 
 [Subscribe via RSS](https://ianrastall.github.io/top-headline/feed.xml) · [Full archive](editions.json)
 
 ## Earlier headlines
 
+- Dec 21, 2026 · 05:59 CST — <a href="https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&amp;at_campaign=rss">China vows measures against US laws to restrict AI chip exports</a>
 - Dec 21, 2026 · 02:58 CST — <a href="https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&amp;at_campaign=rss">Four Seasons singer Frankie Valli dies aged 92</a>
 - Dec 20, 2026 · 22:11 CST — <a href="https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&amp;at_campaign=rss">Fresh strikes on Putin&#x27;s Crimean Bridge halt rail traffic, Ukraine says</a>
 - Dec 20, 2026 · 09:23 CST — <a href="https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&amp;at_campaign=rss">Tens of thousands of Hezbollah supporters stage mass protest in central Beirut</a>
@@ -17,7 +18,6 @@ BBC World — <a href="https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medi
 - Dec 18, 2026 · 08:56 CST — <a href="https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&amp;at_campaign=rss">Ukraine strikes Russian bridge to Crimea, Russia says</a>
 - Dec 17, 2026 · 16:16 CST — <a href="https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&amp;at_campaign=rss">Trump says he has &#x27;nothing to hide&#x27; after Congress overrides Epstein files veto</a>
 - Dec 17, 2026 · 08:56 CST — <a href="https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&amp;at_campaign=rss">Sara Duterte ousted as Philippines vice-president and banned from politics</a>
-- Dec 16, 2026 · 23:30 CST — <a href="https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&amp;at_campaign=rss">Congress to vote on overriding Trump after he vetoes new Epstein bill</a>
 
 <!-- headline:end -->
 
