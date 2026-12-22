@@ -2,12 +2,13 @@
 
 <!-- headline:start -->
 
-BBC World — <a href="https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&amp;at_campaign=rss">Serbia blast death toll rises to 20 as Russia continues to deny involvement</a>
+BBC World — <a href="https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&amp;at_campaign=rss">Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire</a>
 
 [Subscribe via RSS](https://ianrastall.github.io/top-headline/feed.xml) · [Full archive](editions.json)
 
 ## Earlier headlines
 
+- Dec 22, 2026 · 07:59 CST — <a href="https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&amp;at_campaign=rss">Serbia blast death toll rises to 20 as Russia continues to deny involvement</a>
 - Dec 21, 2026 · 17:02 CST — <a href="https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&amp;at_campaign=rss">US Congress passes AI chip export restrictions in wake of Nvidia scandal</a>
 - Dec 21, 2026 · 15:02 CST — <a href="https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&amp;at_campaign=rss">Ukrainians in &#x27;tormented city&#x27; see life upended by Russian strikes</a>
 - Dec 21, 2026 · 05:59 CST — <a href="https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&amp;at_campaign=rss">China vows measures against US laws to restrict AI chip exports</a>
@@ -17,7 +18,6 @@ BBC World — <a href="https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medi
 - Dec 19, 2026 · 23:02 CST — <a href="https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&amp;at_campaign=rss">Israeli PM Eisenkot says government &#x27;will not surrender&#x27; as protests turn violent</a>
 - Dec 19, 2026 · 09:14 CST — <a href="https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&amp;at_campaign=rss">Romania accuses Russia of attacking three cargo ships in Nato country&#x27;s waters</a>
 - Dec 18, 2026 · 16:50 CST — <a href="https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&amp;at_campaign=rss">Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO</a>
-- Dec 18, 2026 · 08:56 CST — <a href="https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&amp;at_campaign=rss">Ukraine strikes Russian bridge to Crimea, Russia says</a>
 
 <!-- headline:end -->
 
