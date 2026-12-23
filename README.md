@@ -2,7 +2,7 @@
 
 <!-- headline:start -->
 
-BBC World — <a href="https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&amp;at_campaign=rss">Trump confirms deal to sell historic building near White House to his library foundation</a>
+BBC World — <a href="https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&amp;at_campaign=rss">Trump confirms deal to sell historic property near White House to his library foundation</a>
 
 [Subscribe via RSS](https://ianrastall.github.io/top-headline/feed.xml) · [Full archive](editions.json)
 
