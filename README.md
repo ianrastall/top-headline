@@ -2,12 +2,13 @@
 
 <!-- headline:start -->
 
-BBC World — <a href="https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&amp;at_campaign=rss">Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches</a>
+BBC World — <a href="https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&amp;at_campaign=rss">Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment</a>
 
 [Subscribe via RSS](https://ianrastall.github.io/top-headline/feed.xml) · [Full archive](editions.json)
 
 ## Earlier headlines
 
+- Dec 23, 2026 · 10:10 CST — <a href="https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&amp;at_campaign=rss">Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches</a>
 - Dec 22, 2026 · 14:50 CST — <a href="https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&amp;at_campaign=rss">Trump confirms deal to sell historic property near White House to his library foundation</a>
 - Dec 22, 2026 · 09:59 CST — <a href="https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&amp;at_campaign=rss">Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire</a>
 - Dec 22, 2026 · 07:59 CST — <a href="https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&amp;at_campaign=rss">Serbia blast death toll rises to 20 as Russia continues to deny involvement</a>
@@ -17,7 +18,6 @@ BBC World — <a href="https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medi
 - Dec 21, 2026 · 02:58 CST — <a href="https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&amp;at_campaign=rss">Four Seasons singer Frankie Valli dies aged 92</a>
 - Dec 20, 2026 · 22:11 CST — <a href="https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&amp;at_campaign=rss">Fresh strikes on Putin&#x27;s Crimean Bridge halt rail traffic, Ukraine says</a>
 - Dec 20, 2026 · 09:23 CST — <a href="https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&amp;at_campaign=rss">Tens of thousands of Hezbollah supporters stage mass protest in central Beirut</a>
-- Dec 19, 2026 · 23:02 CST — <a href="https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&amp;at_campaign=rss">Israeli PM Eisenkot says government &#x27;will not surrender&#x27; as protests turn violent</a>
 
 <!-- headline:end -->
 
