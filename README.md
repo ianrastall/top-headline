@@ -2,12 +2,13 @@
 
 <!-- headline:start -->
 
-BBC World — <a href="https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&amp;at_campaign=rss">Zelensky and Putin say truce largely holding as Ukraine and allies call for extension</a>
+BBC World — <a href="https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&amp;at_campaign=rss">Pope prays for &#x27;peace of Christmas&#x27; as Ukraine and Russia truce holds</a>
 
 [Subscribe via RSS](https://ianrastall.github.io/top-headline/feed.xml) · [Full archive](editions.json)
 
 ## Earlier headlines
 
+- Dec 24, 2026 · 05:21 CST — <a href="https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&amp;at_campaign=rss">Zelensky and Putin say truce largely holding as Ukraine and allies call for extension</a>
 - Dec 24, 2026 · 00:20 CST — <a href="https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&amp;at_campaign=rss">Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment</a>
 - Dec 23, 2026 · 10:10 CST — <a href="https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&amp;at_campaign=rss">Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches</a>
 - Dec 22, 2026 · 14:50 CST — <a href="https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&amp;at_campaign=rss">Trump confirms deal to sell historic property near White House to his library foundation</a>
@@ -17,7 +18,6 @@ BBC World — <a href="https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medi
 - Dec 21, 2026 · 15:02 CST — <a href="https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&amp;at_campaign=rss">Ukrainians in &#x27;tormented city&#x27; see life upended by Russian strikes</a>
 - Dec 21, 2026 · 05:59 CST — <a href="https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&amp;at_campaign=rss">China vows measures against US laws to restrict AI chip exports</a>
 - Dec 21, 2026 · 02:58 CST — <a href="https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&amp;at_campaign=rss">Four Seasons singer Frankie Valli dies aged 92</a>
-- Dec 20, 2026 · 22:11 CST — <a href="https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&amp;at_campaign=rss">Fresh strikes on Putin&#x27;s Crimean Bridge halt rail traffic, Ukraine says</a>
 
 <!-- headline:end -->
 
