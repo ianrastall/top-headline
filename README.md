@@ -2,7 +2,7 @@
 
 <!-- headline:start -->
 
-BBC World — <a href="https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&amp;at_campaign=rss">Russia resumes strikes across Ukraine after ceasefire ends</a>
+BBC World — <a href="https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&amp;at_campaign=rss">Zelensky warns of potential &#x27;massive&#x27; Russian strikes ahead of next ceasefire</a>
 
 [Subscribe via RSS](https://ianrastall.github.io/top-headline/feed.xml) · [Full archive](editions.json)
 
