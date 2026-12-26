@@ -2,12 +2,13 @@
 
 <!-- headline:start -->
 
-BBC World — <a href="https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&amp;at_campaign=rss">Zelensky warns of potential &#x27;massive&#x27; Russian strikes ahead of next ceasefire</a>
+BBC World — <a href="https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&amp;at_campaign=rss">Hezbollah&#x27;s top military commander targeted in air strike, Israel says</a>
 
 [Subscribe via RSS](https://ianrastall.github.io/top-headline/feed.xml) · [Full archive](editions.json)
 
 ## Earlier headlines
 
+- Dec 25, 2026 · 15:52 CST — <a href="https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&amp;at_campaign=rss">Zelensky warns of potential &#x27;massive&#x27; Russian strikes ahead of next ceasefire</a>
 - Dec 24, 2026 · 22:30 CST — <a href="https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&amp;at_campaign=rss">Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it</a>
 - Dec 24, 2026 · 05:21 CST — <a href="https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&amp;at_campaign=rss">Zelensky and Putin say truce largely holding as Ukraine and allies call for extension</a>
 - Dec 24, 2026 · 00:20 CST — <a href="https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&amp;at_campaign=rss">Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment</a>
@@ -17,7 +18,6 @@ BBC World — <a href="https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medi
 - Dec 22, 2026 · 07:59 CST — <a href="https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&amp;at_campaign=rss">Serbia blast death toll rises to 20 as Russia continues to deny involvement</a>
 - Dec 21, 2026 · 17:02 CST — <a href="https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&amp;at_campaign=rss">US Congress passes AI chip export restrictions in wake of Nvidia scandal</a>
 - Dec 21, 2026 · 15:02 CST — <a href="https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&amp;at_campaign=rss">Ukrainians in &#x27;tormented city&#x27; see life upended by Russian strikes</a>
-- Dec 21, 2026 · 05:59 CST — <a href="https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&amp;at_campaign=rss">China vows measures against US laws to restrict AI chip exports</a>
 
 <!-- headline:end -->
 
