@@ -2,12 +2,13 @@
 
 <!-- headline:start -->
 
-BBC World — <a href="https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&amp;at_campaign=rss">Democrats push war powers measure after Trump&#x27;s strikes on Cuba</a>
+BBC World — <a href="https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&amp;at_campaign=rss">US strike on Havana in maps and images</a>
 
 [Subscribe via RSS](https://ianrastall.github.io/top-headline/feed.xml) · [Full archive](editions.json)
 
 ## Earlier headlines
 
+- Dec 28, 2026 · 23:59 CST — <a href="https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&amp;at_campaign=rss">Democrats push war powers measure after Trump&#x27;s strikes on Cuba</a>
 - Dec 28, 2026 · 19:07 CST — <a href="https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&amp;at_campaign=rss">Hasina&#x27;s foiled homecoming tests India&#x27;s gamble on Bangladesh</a>
 - Dec 28, 2026 · 06:12 CST — <a href="https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&amp;at_campaign=rss">Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh</a>
 - Dec 27, 2026 · 21:11 CST — <a href="https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&amp;at_campaign=rss">Trump says he will not sign bill that puts tight limits on AI chip exports</a>
@@ -17,7 +18,6 @@ BBC World — <a href="https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medi
 - Dec 24, 2026 · 05:21 CST — <a href="https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&amp;at_campaign=rss">Zelensky and Putin say truce largely holding as Ukraine and allies call for extension</a>
 - Dec 24, 2026 · 00:20 CST — <a href="https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&amp;at_campaign=rss">Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment</a>
 - Dec 23, 2026 · 10:10 CST — <a href="https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&amp;at_campaign=rss">Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches</a>
-- Dec 22, 2026 · 14:50 CST — <a href="https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&amp;at_campaign=rss">Trump confirms deal to sell historic property near White House to his library foundation</a>
 
 <!-- headline:end -->
 
