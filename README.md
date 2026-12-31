@@ -2,12 +2,13 @@
 
 <!-- headline:start -->
 
-BBC World — <a href="https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&amp;at_campaign=rss">Trump signs legislation to ban Chinese cars from US market</a>
+BBC World — <a href="https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&amp;at_campaign=rss">Dozens feared dead after avalanche buries Kashmir village</a>
 
 [Subscribe via RSS](https://ianrastall.github.io/top-headline/feed.xml) · [Full archive](editions.json)
 
 ## Earlier headlines
 
+- Dec 30, 2026 · 23:46 CST — <a href="https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&amp;at_campaign=rss">Trump signs legislation to ban Chinese cars from US market</a>
 - Dec 30, 2026 · 16:08 CST — <a href="https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&amp;at_campaign=rss">Second 48-hour ceasefire between Ukraine and Russia takes effect</a>
 - Dec 30, 2026 · 11:10 CST — <a href="https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&amp;at_campaign=rss">Cuba &#x27;will not kneel before the empire&#x27;, President Díaz-Canel says</a>
 - Dec 29, 2026 · 14:52 CST — <a href="https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&amp;at_campaign=rss">Trump says US talking to Cuba &#x27;on daily basis&#x27; after strikes</a>
@@ -17,7 +18,6 @@ BBC World — <a href="https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medi
 - Dec 28, 2026 · 06:12 CST — <a href="https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&amp;at_campaign=rss">Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh</a>
 - Dec 27, 2026 · 21:11 CST — <a href="https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&amp;at_campaign=rss">Trump says he will not sign bill that puts tight limits on AI chip exports</a>
 - Dec 26, 2026 · 17:53 CST — <a href="https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&amp;at_campaign=rss">Funeral held for Hezbollah commander killed in Israeli strike</a>
-- Dec 25, 2026 · 15:52 CST — <a href="https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&amp;at_campaign=rss">Zelensky warns of potential &#x27;massive&#x27; Russian strikes ahead of next ceasefire</a>
 
 <!-- headline:end -->
 
