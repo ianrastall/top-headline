@@ -2,7 +2,7 @@
 
 <!-- headline:start -->
 
-BBC World — <a href="https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&amp;at_campaign=rss">Dozens feared dead after avalanche buries Kashmir village</a>
+BBC World — <a href="https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&amp;at_campaign=rss">At least 28 dead and dozens missing after avalanche buries Kashmir village</a>
 
 [Subscribe via RSS](https://ianrastall.github.io/top-headline/feed.xml) · [Full archive](editions.json)
 
