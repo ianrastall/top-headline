@@ -2,12 +2,13 @@
 
 <!-- headline:start -->
 
-BBC World — <a href="https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&amp;at_campaign=rss">Raúl Castro says Cuba will &#x27;overcome obstacles&#x27; as Trump says Castros could leave country</a>
+BBC World — <a href="https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&amp;at_campaign=rss">Kashmir villagers tell BBC they dug for avalanche survivors for days</a>
 
 [Subscribe via RSS](https://ianrastall.github.io/top-headline/feed.xml) · [Full archive](editions.json)
 
 ## Earlier headlines
 
+- Jan 01, 2027 · 07:27 CST — <a href="https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&amp;at_campaign=rss">Raúl Castro says Cuba will &#x27;overcome obstacles&#x27; as Trump says Castros could leave country</a>
 - Dec 31, 2026 · 20:42 CST — <a href="https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&amp;at_campaign=rss">More than 40 dead and dozens missing in Kashmir avalanche that buried village</a>
 - Dec 31, 2026 · 17:50 CST — <a href="https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&amp;at_campaign=rss">Trump raises US auto tariffs on Canada in trade war escalation</a>
 - Dec 31, 2026 · 16:50 CST — <a href="https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&amp;at_campaign=rss">&#x27;The toughest year for Cubans&#x27; - BBC reports from Havana</a>
@@ -17,7 +18,6 @@ BBC World — <a href="https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medi
 - Dec 30, 2026 · 11:10 CST — <a href="https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&amp;at_campaign=rss">Cuba &#x27;will not kneel before the empire&#x27;, President Díaz-Canel says</a>
 - Dec 29, 2026 · 14:52 CST — <a href="https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&amp;at_campaign=rss">Trump says US talking to Cuba &#x27;on daily basis&#x27; after strikes</a>
 - Dec 29, 2026 · 11:05 CST — <a href="https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&amp;at_campaign=rss">US strike on Havana in maps and images</a>
-- Dec 28, 2026 · 23:59 CST — <a href="https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&amp;at_campaign=rss">Democrats push war powers measure after Trump&#x27;s strikes on Cuba</a>
 
 <!-- headline:end -->
 
