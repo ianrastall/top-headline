@@ -2,12 +2,13 @@
 
 <!-- headline:start -->
 
-BBC World — <a href="https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&amp;at_campaign=rss">More than 40 dead and dozens missing in Kashmir avalanche that buried village</a>
+BBC World — <a href="https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&amp;at_campaign=rss">Raúl Castro says Cuba will &#x27;overcome obstacles&#x27; as Trump says Castros could leave country</a>
 
 [Subscribe via RSS](https://ianrastall.github.io/top-headline/feed.xml) · [Full archive](editions.json)
 
 ## Earlier headlines
 
+- Dec 31, 2026 · 20:42 CST — <a href="https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&amp;at_campaign=rss">More than 40 dead and dozens missing in Kashmir avalanche that buried village</a>
 - Dec 31, 2026 · 17:50 CST — <a href="https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&amp;at_campaign=rss">Trump raises US auto tariffs on Canada in trade war escalation</a>
 - Dec 31, 2026 · 16:50 CST — <a href="https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&amp;at_campaign=rss">&#x27;The toughest year for Cubans&#x27; - BBC reports from Havana</a>
 - Dec 31, 2026 · 03:46 CST — <a href="https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&amp;at_campaign=rss">At least 31 dead and dozens missing after avalanche buries Kashmir village</a>
@@ -17,7 +18,6 @@ BBC World — <a href="https://www.bbc.co.uk/news/articles/cw0778394981o?at_medi
 - Dec 29, 2026 · 14:52 CST — <a href="https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&amp;at_campaign=rss">Trump says US talking to Cuba &#x27;on daily basis&#x27; after strikes</a>
 - Dec 29, 2026 · 11:05 CST — <a href="https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&amp;at_campaign=rss">US strike on Havana in maps and images</a>
 - Dec 28, 2026 · 23:59 CST — <a href="https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&amp;at_campaign=rss">Democrats push war powers measure after Trump&#x27;s strikes on Cuba</a>
-- Dec 28, 2026 · 19:07 CST — <a href="https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&amp;at_campaign=rss">Hasina&#x27;s foiled homecoming tests India&#x27;s gamble on Bangladesh</a>
 
 <!-- headline:end -->
 
